@@ -140,7 +140,7 @@ fun RegistrationScreen() {
                 Text("Registrar")
             }
 
-            // Mensaje de resultado
+            // Mensaje de resultados
             Spacer(modifier = Modifier.height(16.dp))
             Text(
                 text = resultMessage,
